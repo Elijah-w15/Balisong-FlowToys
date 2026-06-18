@@ -2,8 +2,6 @@
 
 A smart flow toy with embedded electronics, custom PCB, and persistence-of-vision LED effects. Hardware, firmware, and mechanical design from scratch.
 
-**[balisongflowtoys.com](https://balisongflowtoys.com)** · **[@balisong.flowtoys](https://instagram.com/balisong.flowtoys)**
-
 ---
 
 ## What It Is
@@ -33,3 +31,8 @@ First PCB revision in hand. Second revision in progress. Mechanical redesign and
 This repository contains project documentation and design notes. Firmware and PCB files are not public.
 
 ---
+
+## Links
+
+**[balisongflowtoys.com](https://balisongflowtoys.com)** · **[@balisong.flowtoys](https://instagram.com/balisong.flowtoys)**
+
